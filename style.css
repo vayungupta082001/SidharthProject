@@ -1,0 +1,173 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(270deg, #4facfe, #00f2fe, #43e97b, #38f9d7, #fa709a, #fee140, #a18cd1, #fbc2eb);
+  background-size: 1600% 1600%;
+  animation: gradientShift 20s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+/* Sign In */
+#signin-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #56ccf2, #2f80ed);
+}
+
+.signin-container {
+  background: white;
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.signin-container h1 {
+  font-family: 'Merriweather', serif;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.signin-container p {
+  font-weight: 300;
+  color: #555;
+}
+
+.signin-container input {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.8rem;
+  width: 80%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.signin-container button {
+  background: #2f80ed;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.signin-container button:hover {
+  background: #1d5fcc;
+}
+
+/* Hide main page before sign in */
+.hidden {
+  display: none;
+}
+
+/* Navbar */
+.navbar {
+  background: #2f80ed;
+  padding: 1rem;
+  text-align: center;
+}
+
+.navbar a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Carousel */
+.carousel {
+  background: white;
+  margin: 2rem auto;
+  width: 70%;
+  padding: 1.5rem;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-style: italic;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.carousel-item {
+  display: none;
+}
+
+.carousel-item.active {
+  display: block;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero h1 {
+  font-family: 'Merriweather', serif;
+  font-size: 2.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Sections */
+.section {
+  padding: 3rem 10%;
+  background: #f9fcff;
+  margin-bottom: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+  font-family: 'Merriweather', serif;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Donate Button */
+.donate-btn {
+  background: #27ae60;
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate-btn:hover {
+  background: #1e8449;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.footer-box {
+  background: #2f80ed;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-weight: 400;
+  border-radius: 15px 15px 0 0;
+}
